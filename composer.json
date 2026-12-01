@@ -1,7 +1,7 @@
 {
   "name": "clubstudioltd/craft-asset-rev",
   "description": "A plugin to aid cache-busting",
-  "version": "8.0.0",
+  "version": "8.0.1",
   "type": "craft-plugin",
   "license": "MIT",
   "require": {
@@ -33,6 +33,9 @@
     "allow-plugins": {
       "yiisoft/yii2-composer": true,
       "craftcms/plugin-installer": true
+    },
+    "platform": {
+      "php": "8.2.0"
     }
   }
 }
